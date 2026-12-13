@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Bhushan Kale</h1>
-<h3 align="center">Learning in public, breaking things in private.</h3>
 
 - 🔭 I’m currently working on [HospIQ, a multimodal hospital automation system (Sensor module)](https://github.com/Bhushan30116/Hospital-Automation)
 
